@@ -73,6 +73,12 @@ Four revision lessons for Year 11 before the November exams, using real Cambridg
 | P1 | 3.1 | [Hardware 3](9618%20P1/Hardware%203) — IA Term 1B review (two's complement, file sizes, two-point answers), then laser and 3D printers, microphones and speakers with ADC/DAC, touchscreens, VR headsets, and monitoring and control systems with sensors, actuators and feedback | Y12 |
 | P1 | 1.1–3.1 | [Paper 1 Practice (Ch1-3.1)](9618%20P1/Paper%201%20Practice%20(Ch1-3.1)) — 127-mark past paper practice on data representation, multimedia, compression, networks, the internet and hardware (mark scheme is teacher-only) | Y12 |
 
+### Chapter 15 · Hardware and virtual machines
+
+| Paper | Section | Lesson | Year |
+| --- | --- | --- | --- |
+| P3 | 15.2 | [Boolean Algebra](9618%20P3/Boolean%20Algebra) — self-contained independent study booklet: gates and truth tables, laws of Boolean algebra, De Morgan, sum-of-products, circuits, K-maps (wrap-around and corners), half/full adders, SR and JK flip-flops; 12 real 2021-2025 Paper 3 questions (82 marks) with the mark scheme at the back | Y13 |
+
 ### Chapter 19 · Computational thinking and problem-solving
 
 | Paper | Section | Lesson | Year |
